@@ -10,7 +10,7 @@
 brew install sidimam/tap/unraid-gateway
 ```
 
-Homebrew downloads the tagged source (`v0.18.0`), builds it with Go (installed automatically as a build dependency) and installs two commands:
+Homebrew downloads the tagged source (`v0.18.1`), builds it with Go (installed automatically as a build dependency) and installs two commands:
 
 | Command | What it does |
 |---|---|
@@ -70,7 +70,7 @@ Then publish the port the way the [gateway wiki](https://github.com/sidimam/unra
 | Field | Value |
 |---|---|
 | Name | `unraid-gateway` |
-| Current version | `0.18.0` (revision 1: launcher with the environment file, persistent state folder) |
+| Current version | `0.18.1` |
 | Source | `https://github.com/sidimam/unraid-gateway/archive/refs/tags/v<version>.tar.gz` |
 | `head` | `brew install --HEAD sidimam/tap/unraid-gateway` builds the `main` branch |
 | License | MIT |
@@ -78,6 +78,7 @@ Then publish the port the way the [gateway wiki](https://github.com/sidimam/unra
 
 ## Recent versions
 
+- **0.18.1:** the item index no longer makes requests wait seconds behind its background scan (subtree lookups by path range instead of a full-table `LIKE`), directory moves with accented names keep the ids, the change journal is trimmed every hour.
 - **0.18.0:** notification channels configurable from the web UI (`notify.json`), *Send a test* in the Notifications card.
 - **0.17.0:** Health tab with charts of load and traffic, user device pop-ups.
 - **0.16.0:** `/fs/hash` quick content fingerprint, used by the apps to resolve sync conflicts.
