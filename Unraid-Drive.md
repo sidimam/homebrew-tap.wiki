@@ -46,4 +46,4 @@ They are the same app, from the same source. The Mac App Store build is installe
 - **1.5.3 (build 48):** API key, Cloudflare service token and Unraid login live in the profile and sync with iCloud, so a new or reinstalled device is ready at once.
 - **1.5.2 (build 47):** urgent fix for the Files location on iPhone and iPad.
 
-Full history: [CHANGELOG](https://github.com/sidimam/unraid-drive/blob/main/CHANGELOG.md). Third-party software: libmpv and FFmpeg (LGPL) through MPVKit, for the built-in player.
+Full history: [CHANGELOG](https://github.com/sidimam/unraid-drive/blob/main/changelog.md). Third-party software: libmpv and FFmpeg (LGPL) through MPVKit, for the built-in player.

@@ -36,4 +36,4 @@ They are the same app. The Homebrew/DMG build is signed with Developer ID (bundl
 - **1.5.1 (build 27):** much lower CPU use when the app sits idle; the server password lives in the profile and syncs through iCloud with it.
 - **1.5 (build 26):** hinge-aware layouts for the iPhone Duo and two columns on iPad, server lists (server.met sources and custom URLs), Continuity across devices, iCloud backup of the settings.
 
-Full history: [CHANGELOG](https://github.com/sidimam/AmuleRemote/blob/main/CHANGELOG.md).
+Full history: [CHANGELOG](https://github.com/sidimam/AmuleRemote/blob/main/changelog.md).
