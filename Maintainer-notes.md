@@ -26,7 +26,7 @@ At every release of the app:
 
    On a Mac that has the Mac App Store copy of the app installed, do not `brew upgrade` to test: it would replace the App Store install.
 
-5. Commit and push. Users get the new version with `brew update && brew upgrade --cask <token>`.
+5. Add the entry at the top of `changelog.md` (today's section) in the same commit, then commit and push. Users get the new version with `brew update && brew upgrade --cask <token>`.
 6. Keep the last three GitHub releases (plus milestone releases): a user with an older tap still finds the DMG it points to. Delete older ones together with their tags.
 
 Conventions: `depends_on macos: :sonoma` for both; `depends_on arch: :arm64` only for `amule-remote` (Unraid Drive is universal); `unraid-drive` has `uninstall quit:` so the File Provider extension is not running while the bundle is replaced; `zap trash` lists the preferences, the containers and the app group of the Developer ID build.
@@ -52,7 +52,9 @@ At every release of the gateway:
    brew install --build-from-source sidimam/tap/unraid-gateway && brew test unraid-gateway
    ```
 
-5. Commit and push.
+5. Add the entry at the top of `changelog.md` (today's section) in the same commit, then commit and push.
+
+Every commit to the tap adds its line to `changelog.md`; wiki changes go on the [Changelog](Changelog) page.
 
 How the service is put together: `brew services` runs `bin/unraid-gateway-service`, a small launcher written by the formula that loads `etc/unraid-gateway/env` (if present, `KEY=value` lines) and then `exec`s the gateway. The service block sets `DATA_ROOT`, `DEVICES_FILE`, `INDEX_DB`, `WEBUI_API_KEY_FILE` (under `var/unraid-gateway`), `LISTEN_ADDR` and `USER_AUTH`; the env file wins over them. `UNRAID_URL` has no default on purpose: the gateway refuses to start without it.
 

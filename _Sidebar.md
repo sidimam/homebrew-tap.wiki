@@ -10,6 +10,7 @@
 **Help**
 - [Troubleshooting](Troubleshooting)
 - [Maintainer notes](Maintainer-notes)
+- [Changelog](Changelog)
 
 ---
 - [aMule Remote repo](https://github.com/sidimam/AmuleRemote)

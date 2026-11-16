@@ -1,0 +1,25 @@
+# Changelog
+
+Changes to the tap and to this wiki, newest first. The full list of tap commits (one line per cask or formula bump, with its hash) is in [`changelog.md`](https://github.com/sidimam/homebrew-tap/blob/main/changelog.md) in the repository; what changed inside each app is in its own changelog, linked from the package pages.
+
+## 2026-11-16
+- New **Changelog** page (this one), linked from the sidebar. The repository's history file is now `changelog.md`, and every commit adds its entry there.
+- Changelog links on the package pages point to `changelog.md`.
+
+## 2026-11-12
+- **unraid-gateway 0.18.1**: index subtree queries and journal pruning. Formula and [unraid-gateway](unraid-gateway) page updated.
+
+## 2026-11-11
+- **Wiki created**: [Home](Home) with the table of the three packages, one page per package ([aMule Remote](aMule-Remote), [Unraid Drive](Unraid-Drive), [unraid-gateway](unraid-gateway)), [Troubleshooting](Troubleshooting) and [Maintainer notes](Maintainer-notes). The repository README became an index that points here.
+- **unraid-gateway 0.18.0 revision 1**: `brew services` now runs `bin/unraid-gateway-service`, which loads `etc/unraid-gateway/env`. Before this fix the env file was never read, so the service exited at once ("UNRAID_URL is required"). State moved under `var/unraid-gateway/config`.
+
+## 2026-11-09
+- **Unraid Drive 1.5.4 (build 49)**: two columns on iPad, Vision Pro and the open iPhone Duo.
+
+## 2026-11-02
+- **aMule Remote 1.5.1 (build 27)**: lower idle CPU; the password is stored in the server profile.
+
+## Earlier
+- **Unraid Drive**: 1.5.3 (48) on 1 Nov 2026, 1.5.2 (47) on 25 Oct, 1.5.1 (46) on 22 Oct, 1.5 (45) on 21 Oct, then the 1.4 and 1.3 series back to the first cask, 1.0 (17), on 9 Sep 2026.
+- **unraid-gateway**: 0.18.0 on 22 Oct 2026, back to the first formula, 0.4.0, on 9 Sep 2026.
+- **aMule Remote**: 1.5 (26) on 21 Oct 2026, the 1.4 series in September, back to the first cask, 1.2 (17), on 8 Sep 2026.
