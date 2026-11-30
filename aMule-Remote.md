@@ -21,7 +21,7 @@ brew install --cask sidimam/tap/amule-remote
 | Field | Value |
 |---|---|
 | Token | `amule-remote` |
-| Current version | `1.5.1,27` (1.5.1, build 27) |
+| Current version | `1.5.2,29` (1.5.2, build 29) |
 | Download | `https://github.com/sidimam/AmuleRemote/releases/download/v<marketing>-build<build>/aMuleRemote-macOS.dmg` |
 | Checksum | SHA-256 of the DMG, verified by Homebrew before installing |
 | Livecheck | latest GitHub release tag (`vX.Y-buildN`) |
@@ -33,6 +33,7 @@ They are the same app. The Homebrew/DMG build is signed with Developer ID (bundl
 
 ## Recent versions
 
+- **1.5.2 (build 29):** explanations and warnings behind an (i) button, iOS 27-style walkthrough icons, texts that say where the server password really lives (the profile, synced through iCloud); the DMG is signed with the new Developer ID certificate from Apple's G2 authority.
 - **1.5.1 (build 27):** much lower CPU use when the app sits idle; the server password lives in the profile and syncs through iCloud with it.
 - **1.5 (build 26):** hinge-aware layouts for the iPhone Duo and two columns on iPad, server lists (server.met sources and custom URLs), Continuity across devices, iCloud backup of the settings.
 
