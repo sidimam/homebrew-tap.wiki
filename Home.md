@@ -7,7 +7,7 @@ This Homebrew tap distributes the Mac builds of Simone Di Mambro's apps outside 
 | Package | Type | Version | What it is | Page |
 |---|---|---|---|---|
 | `amule-remote` | cask | 1.5.1 (build 27) | Native remote control for an aMule (`amuled`) server over the EC protocol | [aMule Remote](aMule-Remote) |
-| `unraid-drive` | cask | 1.5.4 (build 49) | Your Unraid shares in the Finder sidebar (File Provider) with a menu bar panel | [Unraid Drive](Unraid-Drive) |
+| `unraid-drive` | cask | 1.5.5 (build 50) | Your Unraid shares in the Finder sidebar (File Provider) with a menu bar panel | [Unraid Drive](Unraid-Drive) |
 | `unraid-gateway` | formula | 0.18.1 | The server side of Unraid Drive: authenticated file API and Unraid API proxy, as a background service | [unraid-gateway](unraid-gateway) |
 
 Versions as of 11 November 2026; the live values are always in [`Casks/`](https://github.com/sidimam/homebrew-tap/tree/main/Casks) and [`Formula/`](https://github.com/sidimam/homebrew-tap/tree/main/Formula).

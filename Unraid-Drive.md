@@ -27,7 +27,7 @@ Full walkthrough: [Step 7 — Unraid Drive on the Mac](https://github.com/sidima
 | Field | Value |
 |---|---|
 | Token | `unraid-drive` |
-| Current version | `1.5.4,49` (1.5.4, build 49) |
+| Current version | `1.5.5,50` (1.5.5, build 50) |
 | Download | `https://github.com/sidimam/unraid-drive/releases/download/v<marketing>-build<build>/Unraid-Drive-macOS.dmg` |
 | Checksum | SHA-256 of the DMG, verified by Homebrew before installing |
 | Livecheck | latest GitHub release tag (`vX.Y-buildN`) |
@@ -42,6 +42,7 @@ They are the same app, from the same source. The Mac App Store build is installe
 
 ## Recent versions
 
+- **1.5.5 (build 50):** Files and the Finder no longer look for a trash in Unraid Drive locations; the DMG is signed by Apple's Developer ID G2 authority.
 - **1.5.4 (build 49):** two columns on iPad, Vision Pro and the open iPhone Duo; the half-open iPhone Duo works like a small laptop. On the Mac nothing changes in the layout.
 - **1.5.3 (build 48):** API key, Cloudflare service token and Unraid login live in the profile and sync with iCloud, so a new or reinstalled device is ready at once.
 - **1.5.2 (build 47):** urgent fix for the Files location on iPhone and iPad.

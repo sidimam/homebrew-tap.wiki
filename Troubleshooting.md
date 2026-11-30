@@ -37,7 +37,7 @@ codesign -dv --verbose=2 "/Applications/aMule Remote.app" 2>&1 | grep -E "Author
 spctl -a -vv "/Applications/Unraid Drive.app"
 ```
 
-Expected: `Authority=Developer ID Application: SIMONE DI MAMBRO (X5SR67A8AL)` and `source=Notarized Developer ID`. The apps open without Gatekeeper warnings and without Keychain password prompts.
+Expected: `Authority=Developer ID Application: SIMONE DI MAMBRO (X5SR67A8AL)` and `source=Notarized Developer ID`. From Unraid Drive 1.5.5 (and the next aMule Remote release) the certificate is issued by *Developer ID Certification Authority (G2)*: `codesign -dvv` prints the same names, the G2 shows in the intermediate certificate (`OU=G2`). The apps open without Gatekeeper warnings and without Keychain password prompts.
 
 ### aMule Remote does not connect to my server
 

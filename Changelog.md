@@ -2,6 +2,9 @@
 
 Changes to the tap and to this wiki, newest first. The full list of tap commits (one line per cask or formula bump, with its hash) is in [`changelog.md`](https://github.com/sidimam/homebrew-tap/blob/main/changelog.md) in the repository; what changed inside each app is in its own changelog, linked from the package pages.
 
+## 2026-11-30
+- **Unraid Drive 1.5.5 (build 50)**: no trash lookups in Files and the Finder; DMG signed by the Developer ID G2 authority. Cask stanzas reordered and description shortened for the current `brew style` rules.
+
 ## 2026-11-16
 - New **Changelog** page (this one), linked from the sidebar. The repository's history file is now `changelog.md`, and every commit adds its entry there.
 - Changelog links on the package pages point to `changelog.md`.
