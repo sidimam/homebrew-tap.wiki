@@ -2,6 +2,9 @@
 
 Changes to the tap and to this wiki, newest first. The full list of tap commits (one line per cask or formula bump, with its hash) is in [`changelog.md`](https://github.com/sidimam/homebrew-tap/blob/main/changelog.md) in the repository; what changed inside each app is in its own changelog, linked from the package pages.
 
+## 2026-12-06
+- **unraid-gateway 0.18.2**: security maintenance (Go 1.27, `x/crypto` v0.60.0). Formula and [unraid-gateway](unraid-gateway) page updated.
+
 ## 2026-11-30
 - **aMule Remote 1.5.2 (build 29)**: explanations behind an (i) button, iOS 27-style walkthrough icons, up-to-date wording about the password; DMG signed with the Developer ID G2 certificate. Cask stanzas reordered for the current `brew style` rules.
 - **Unraid Drive 1.5.5 (build 50)**: no trash lookups in Files and the Finder; DMG signed by the Developer ID G2 authority. Cask stanzas reordered and description shortened for the current `brew style` rules.
