@@ -3,6 +3,7 @@
 Changes to the tap and to this wiki, newest first. The full list of tap commits (one line per cask or formula bump, with its hash) is in [`changelog.md`](https://github.com/sidimam/homebrew-tap/blob/main/changelog.md) in the repository; what changed inside each app is in its own changelog, linked from the package pages.
 
 ## 2026-12-06
+- **aMule Remote 1.5.3 (build 31)**: security update (passwords only in the Keychain, encrypted iCloud configuration, unencrypted connection warning). DMG signed with the Developer ID G2 certificate and notarized.
 - **unraid-gateway 0.18.2**: security maintenance (Go 1.27, `x/crypto` v0.60.0). Formula and [unraid-gateway](unraid-gateway) page updated.
 
 ## 2026-11-30
