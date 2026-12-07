@@ -3,6 +3,7 @@
 Changes to the tap and to this wiki, newest first. The full list of tap commits (one line per cask or formula bump, with its hash) is in [`changelog.md`](https://github.com/sidimam/homebrew-tap/blob/main/changelog.md) in the repository; what changed inside each app is in its own changelog, linked from the package pages.
 
 ## 2026-12-07
+- **unraid-gateway 0.18.5**: memory in use matches Unraid's dashboard.
 - **unraid-gateway 0.18.4**: security summary for dashboards (`GET /api/sicurezza/riepilogo`, `POSTURE_TOKEN`).
 
 ## 2026-12-06

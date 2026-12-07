@@ -10,7 +10,7 @@
 brew install sidimam/tap/unraid-gateway
 ```
 
-Homebrew downloads the tagged source (`v0.18.4`), builds it with Go (installed automatically as a build dependency) and installs two commands:
+Homebrew downloads the tagged source (`v0.18.5`), builds it with Go (installed automatically as a build dependency) and installs two commands:
 
 | Command | What it does |
 |---|---|
@@ -70,7 +70,7 @@ Then publish the port the way the [gateway wiki](https://github.com/sidimam/unra
 | Field | Value |
 |---|---|
 | Name | `unraid-gateway` |
-| Current version | `0.18.4` |
+| Current version | `0.18.5` |
 | Source | `https://github.com/sidimam/unraid-gateway/archive/refs/tags/v<version>.tar.gz` |
 | `head` | `brew install --HEAD sidimam/tap/unraid-gateway` builds the `main` branch |
 | License | MIT |
@@ -78,6 +78,7 @@ Then publish the port the way the [gateway wiki](https://github.com/sidimam/unra
 
 ## Recent versions
 
+- **0.18.5:** memory in use in Health matches Unraid's dashboard (total − available, not counting the file cache).
 - **0.18.4:** numbers-only security summary for dashboards (`GET /api/sicurezza/riepilogo`, opened by `POSTURE_TOKEN`).
 - **0.18.3:** security level in Settings (a 0–100 score from the real state of the gateway, with what to fix) and a strict Content-Security-Policy.
 - **0.18.2:** security maintenance — built with Go 1.27, `golang.org/x/crypto` v0.60.0; the Docker image moves to Alpine 3.24 and is published only after a Trivy scan.
