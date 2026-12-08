@@ -27,7 +27,7 @@ Full walkthrough: [Step 7 — Unraid Drive on the Mac](https://github.com/sidima
 | Field | Value |
 |---|---|
 | Token | `unraid-drive` |
-| Current version | `1.5.6,51` (1.5.6, build 51) |
+| Current version | `1.5.7,52` (1.5.7, build 52) |
 | Download | `https://github.com/sidimam/unraid-drive/releases/download/v<marketing>-build<build>/Unraid-Drive-macOS.dmg` |
 | Checksum | SHA-256 of the DMG, verified by Homebrew before installing |
 | Livecheck | latest GitHub release tag (`vX.Y-buildN`) |
@@ -42,6 +42,7 @@ They are the same app, from the same source. The Mac App Store build is installe
 
 ## Recent versions
 
+- **1.5.7 (build 52):** System information shows the memory really in use (total minus available, as on the Unraid dashboard); the server dashboard's CPU, memory and used-space labels are translated.
 - **1.5.6 (build 51):** security release — the configuration synced through iCloud is encrypted (password in iCloud Keychain), credentials kept in the Keychain on each device, stronger Apple TV pairing.
 - **1.5.5 (build 50):** Files and the Finder no longer look for a trash in Unraid Drive locations; the DMG is signed by Apple's Developer ID G2 authority.
 - **1.5.4 (build 49):** two columns on iPad, Vision Pro and the open iPhone Duo; the half-open iPhone Duo works like a small laptop. On the Mac nothing changes in the layout.
