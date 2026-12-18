@@ -5,6 +5,9 @@ Changes to the tap and to this wiki, newest first. The full list of tap commits 
 ## 2026-12-08
 - **Unraid Drive 1.5.7 (build 52)**: memory in use matches Unraid's dashboard; dashboard labels translated.
 
+## 2026-12-18
+- **aMule Remote 1.5.4 (build 32)**: covers, ratings and *already downloaded* in search, from the optional amule-info service; new Rating sort. DMG signed with the Developer ID G2 certificate and notarized.
+
 ## 2026-12-07
 - **unraid-gateway 0.18.5**: memory in use matches Unraid's dashboard.
 - **unraid-gateway 0.18.4**: security summary for dashboards (`GET /api/sicurezza/riepilogo`, `POSTURE_TOKEN`).
