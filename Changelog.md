@@ -2,6 +2,9 @@
 
 Changes to the tap and to this wiki, newest first. The full list of tap commits (one line per cask or formula bump, with its hash) is in [`changelog.md`](https://github.com/sidimam/homebrew-tap/blob/main/changelog.md) in the repository; what changed inside each app is in its own changelog, linked from the package pages.
 
+## 2026-12-22
+- **Unraid Drive 1.5.9 (build 54)**: a native Mac app (Finder-style sidebar, Settings window, cleaner menu bar panel) and a full Status page behind the health dot.
+
 ## 2026-12-19
 - **Unraid Drive 1.5.8 (build 53)**: Settings laid out like the system Settings (topics on iPhone, two columns on iPad, Vision Pro and Mac).
 
