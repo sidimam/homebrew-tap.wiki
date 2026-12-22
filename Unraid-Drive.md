@@ -27,7 +27,7 @@ Full walkthrough: [Step 7 — Unraid Drive on the Mac](https://github.com/sidima
 | Field | Value |
 |---|---|
 | Token | `unraid-drive` |
-| Current version | `1.5.9,54` (1.5.9, build 54) |
+| Current version | `1.5.9,55` (1.5.9, build 55) |
 | Download | `https://github.com/sidimam/unraid-drive/releases/download/v<marketing>-build<build>/Unraid-Drive-macOS.dmg` |
 | Checksum | SHA-256 of the DMG, verified by Homebrew before installing |
 | Livecheck | latest GitHub release tag (`vX.Y-buildN`) |
@@ -42,6 +42,7 @@ They are the same app, from the same source. The Mac App Store build is installe
 
 ## Recent versions
 
+- **1.5.9 (build 55):** on the Mac, Settings › Help and what's new opens the walkthrough again.
 - **1.5.9 (build 54):** a native Mac app — Finder-style sidebar, Settings in its own window, a cleaner menu bar panel with the activity in its own window; the health dot opens a full Status page.
 - **1.5.8 (build 53):** Settings laid out like the system Settings: topics and pages on iPhone, two columns on iPad, Vision Pro and the Mac; explanations behind an (i).
 - **1.5.7 (build 52):** System information shows the memory really in use (total minus available, as on the Unraid dashboard); the server dashboard's CPU, memory and used-space labels are translated.
