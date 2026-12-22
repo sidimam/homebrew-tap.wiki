@@ -3,6 +3,7 @@
 Changes to the tap and to this wiki, newest first. The full list of tap commits (one line per cask or formula bump, with its hash) is in [`changelog.md`](https://github.com/sidimam/homebrew-tap/blob/main/changelog.md) in the repository; what changed inside each app is in its own changelog, linked from the package pages.
 
 ## 2026-12-22
+- **aMule Remote 1.5.8 (build 39)**: same look as aMule's web interface (coloured sidebar, category tabs, status pills, category menu in the rows); a deleted server profile no longer comes back. DMG signed with the Developer ID G2 certificate and notarized.
 - **Unraid Drive 1.5.9 (build 55)**: Mac fix — Settings › Help and what's new opens the walkthrough again.
 - **Unraid Drive 1.5.9 (build 54)**: a native Mac app (Finder-style sidebar, Settings window, cleaner menu bar panel) and a full Status page behind the health dot.
 

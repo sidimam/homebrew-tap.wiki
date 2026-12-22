@@ -21,7 +21,7 @@ brew install --cask sidimam/tap/amule-remote
 | Field | Value |
 |---|---|
 | Token | `amule-remote` |
-| Current version | `1.5.5,33` (1.5.5, build 33) |
+| Current version | `1.5.8,39` (1.5.8, build 39) |
 | Download | `https://github.com/sidimam/AmuleRemote/releases/download/v<marketing>-build<build>/aMuleRemote-macOS.dmg` |
 | Checksum | SHA-256 of the DMG, verified by Homebrew before installing |
 | Livecheck | latest GitHub release tag (`vX.Y-buildN`) |
@@ -33,6 +33,7 @@ They are the same app. The Homebrew/DMG build is signed with Developer ID (bundl
 
 ## Recent versions
 
+- **1.5.8 (build 39):** same look as aMule's web interface: coloured sidebar, category tabs with file counts, status pills, category menu in the rows of Transfers and Search. A deleted server profile no longer comes back at the next launch. (1.5.6 and 1.5.7 were iPhone, iPad and Vision Pro only.)
 - **1.5.5 (build 33):** the download category is chosen from the file type in search (Movies, Music, Books, Comics, Software), and you can still pick another one.
 - **1.5.4 (build 32):** covers, ratings and *already downloaded* in search results when the optional amule-info service runs next to aMule; new *Rating* sort (Mac: table column). Without the service nothing changes.
 - **1.5.3 (build 31):** security update: server passwords only in the Keychain (iCloud Keychain when sync is on), profiles and settings synced as one AES-GCM encrypted file in the app's iCloud folder, an *Unencrypted connection* warning when the server is reachable from the Internet. iCloud Keychain must be on to sync; update every device.
